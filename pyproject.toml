@@ -1,0 +1,18 @@
+[project]
+name = "headset-switcher"
+version = "0.1.0"
+description = "Auto-switch Windows audio when a Logitech G522 Lightspeed headset powers on/off"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "comtypes>=1.4.16",
+    "hidapi>=0.15.0",
+    "pillow>=12.3.0",
+    "pycaw>=20251023",
+    "pystray>=0.19.5",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.21.0",
+]
